@@ -1,0 +1,19 @@
+:root {
+  --color-bgcolor: #f0fff1;
+  --color-Titles: #294936;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+  background-color: #d8e2dc;
+}

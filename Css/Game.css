@@ -1,0 +1,109 @@
+.head {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+h1 {
+  color: #294936;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+  font-weight: bolder;
+  margin-top: 30px;
+}
+.head img {
+  width: 150px;
+}
+#loader {
+  width: 100px;
+  height: 100px;
+  border: 7px solid #294936;
+  border-bottom-color: transparent;
+  border-top-color: transparent;
+  display: inline-block;
+  border-radius: 50%;
+  animation: rotation 1.5s linear infinite;
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+#container {
+  display: block;
+  width: 700px;
+  margin-bottom: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+.header div {
+  display: flex;
+  align-items: center;
+}
+.header p {
+  color: #294936;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-right: 10px;
+}
+.header span {
+  display: inline-block;
+  color: #294936;
+  width: 25px;
+  height: 25px;
+  line-height: 25px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #294936;
+  border: 4px;
+}
+#Question-box {
+  display: flex;
+  flex-direction: column;
+}
+h3 {
+  background-color: #294936;
+  color: #f0fff1;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 60px 0 30px;
+}
+.answer-text {
+  background-color: #f0fff1;
+  border: none;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  border-radius: 15px;
+  text-align: left;
+  cursor: pointer;
+  border: 2px solid #294936;
+  transition: all 0.2s ease-in;
+}
+.answer-text:hover {
+  background-color: #b0cbb2;
+  border: 2px solid #f0fff1;
+}
+#finish-button,
+#next-button {
+  background-color: #f0fff1;
+  font-size: 1rem;
+  color: #294936;
+  padding: 8px 15px;
+  margin: 20px 20px 0 0;
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+  border-radius: 15px;
+  border: 2px solid #294936;
+}
+#finish-button:hover,
+#next-button:hover {
+  background-color: #294936;
+  color: #f0fff1;
+}
